@@ -2,7 +2,7 @@
 
 > **Who said girls can't do engineering? We proved them wrong - and received the highest award distinction!**
 
-*A collaborative project by **Maria CHMITE** and **[Your Name]***
+*A collaborative project by **Maria CHMITE** and **Meriem Lmoubariki***
 
 ## 🎥 Project Demonstration
 
