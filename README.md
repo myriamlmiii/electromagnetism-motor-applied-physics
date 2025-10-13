@@ -2,7 +2,6 @@
 
 > **Who said girls can't do engineering? We proved them wrong - and received the highest award distinction!**
 
-*A collaborative project by **Maria CHMITE** and **Meriem Lmoubariki***
 
 ## 🎥 Project Demonstration
 
@@ -71,6 +70,6 @@ While others used expensive pre-made kits, we demonstrated **superior comprehens
 > **- Albert Einstein**
 
 ---
-**Project by:** Maria CHMITE & [Your Name]  
+
 **Awarded:** Highest Distinction in Physics  
 **Supervised by:** Physics Department Professor
