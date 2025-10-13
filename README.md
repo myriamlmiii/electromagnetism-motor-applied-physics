@@ -1,4 +1,4 @@
-# 🔬 DC Electric Motor - Award Winning Physics Project for USING MINIMAL MATERIAL ⚡
+# 🔬 DC Electric Motor - Award Winning Physics Project for USING MINIMAL MATERIALS ⚡
 
 > **Who said girls can't do engineering? We proved them wrong - and received the highest award distinction!**
 
