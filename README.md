@@ -1,4 +1,23 @@
-# 🔬 DC Electric Motor - Award Winning Physics Project for USING MINIMAL MATERIALS ⚡
+# Building a DC motor from everyday materials
+
+**[Run the interactive demo ↗](https://myriamlmiii.github.io/myriamlmiii/#motor)** · [Experiment index](https://github.com/myriamlmiii/myriamlmiii/blob/main/PROJECTS.md)
+
+How does coil orientation change the turning force? The coil torque is N × I × A × B × sin θ. Here A is 0.0025 m² and B is 0.08 T. The angle runs from the coil normal to the field. This idealized curve omits friction and commutation.
+
+### Run the example locally
+
+I built this standalone JavaScript example to make the project easy to try. It runs on Node.js 20 or newer with no packages, sign-in or external services. The browser and command line use the same calculation.
+
+```sh
+node demo/motor.js '[60, 25, 0.5]'
+node --test demo/motor.test.cjs
+```
+
+[Implementation](demo/motor.js) · [Tests](demo/motor.test.cjs) · [Example input and output](demo/example.json)
+
+**Original project stack** · Electromagnetism · Coil · Magnet
+
+---
 
 > **Who said girls can't do engineering? We proved them wrong - and received the highest award distinction!**
 
